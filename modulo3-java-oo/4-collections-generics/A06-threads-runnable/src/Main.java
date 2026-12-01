@@ -12,7 +12,6 @@ public class Main {
     }
 
     public static void main(String[] args) {
-
         // INTERFACE RUNNABLE -> CRIA TAREFAS
         Runnable inc = () -> {
             for (int i = 0; i < 100_000; i++)
