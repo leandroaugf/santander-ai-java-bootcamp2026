@@ -3,7 +3,6 @@ import java.time.*;
 public class Main {
     public static void main(String[] args) {
         LocalDateTime localDateTime = LocalDateTime.now();
-
         OffsetDateTime offsetDateTime = OffsetDateTime.now();
 
         Instant instant1 = localDateTime.atZone(ZoneId.systemDefault()).toInstant();
