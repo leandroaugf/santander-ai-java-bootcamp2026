@@ -3,7 +3,7 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
 
-        // SETS
+        // [SETS]
         Set<String> hashSet = new HashSet<>();
         Set<String> linkedHashSet = new LinkedHashSet<>();
         Set<String> treeSet = new TreeSet<>();
@@ -29,7 +29,7 @@ public class Main {
         System.out.println("TreeSet: " + treeSet);
 
 
-        // MAPS
+        // [MAPS]
         Map<Integer, String> hashMap = new HashMap<>();
         Map<Integer, String> linkedHashMap = new LinkedHashMap<>();
         Map<Integer, String> treeMap = new TreeMap<>();
