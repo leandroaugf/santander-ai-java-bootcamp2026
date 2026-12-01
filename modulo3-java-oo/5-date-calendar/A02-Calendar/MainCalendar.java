@@ -1,6 +1,6 @@
-import java.text.ParseException;
 import java.util.Calendar;
 import java.text.DateFormat;
+import java.text.ParseException;
 import java.text.SimpleDateFormat;
 
 public class MainCalendar {
@@ -16,6 +16,7 @@ public class MainCalendar {
         stringDate = stringDate.replace("20:", "00:");
         var newDate = formatter.parse(stringDate);
         var newCalendar = Calendar.getInstance();
+
         newCalendar.setTime(newDate);
         System.out.println(newCalendar);
 
