@@ -7,6 +7,4 @@ public interface TransactionRepository {
     List<Transaction> findAllByCategory(Category category);
 
 
-
-
 }
